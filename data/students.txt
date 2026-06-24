@@ -1,0 +1,8 @@
+UNDERGRAD|U001|John Smith|Computer Science|3.8|2022|3|Dormitory A
+UNDERGRAD|U002|Mary Johnson|Information Technology|3.7|2023|2|Dormitory B
+UNDERGRAD|U003|Robert Williams|Computer Science|3.9|2021|4|Dormitory A
+UNDERGRAD|U004|Emily Brown|Software Engineering|3.6|2023|2|Dormitory C
+GRAD|G001|Alice Chen|Computer Science|3.95|2020|Dr. Johnson|Machine Learning|2025
+GRAD|G002|David Lee|Information Science|3.92|2021|Dr. Smith|Database Systems|2026
+GRAD|G003|Sarah Davis|Artificial Intelligence|3.88|2020|Dr. Brown|Natural Language Processing|2025
+GRAD|G004|Michael Garcia|Data Science|3.85|2022|Dr. Wilson|Big Data Analytics|2027
